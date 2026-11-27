@@ -68,8 +68,8 @@ File: `football_players.csv` — 300 rows · 17 columns · `numpy.random.seed(42
 1. **Clone or download** this repository to your machine:
 
    ```bash
-   git clone https://github.com/your-username/football-analysis.git
-   cd football-analysis
+   git clone https://github.com/anuragamale/Football_Analysis.git
+   cd Football_Analysis
    ```
 
 2. **Install dependencies:**
@@ -129,4 +129,4 @@ File: `football_players.csv` — 300 rows · 17 columns · `numpy.random.seed(42
 This project is released under the [MIT License](https://opensource.org/licenses/MIT).  
 Feel free to use, modify, and distribute it for any purpose. Attribution appreciated but not required.
 
-# Fotball_Analysis
+# Football_Analysis
